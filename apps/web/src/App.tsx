@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Button } from './components/ui/Button'
 import SearchBar from './components/ui/SearchBar'
+import Tag from './components/ui/Tag'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -27,6 +28,7 @@ function App() {
       <Button variant='danger' disabled>Usuń</Button>
       <Button size='lg' className='w-full text-yellow-50'>Kup teraz</Button>
       <SearchBar />
+      <Tag label="NEUROBIOLOGIA" />
     </main>
   )
 }
