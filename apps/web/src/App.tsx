@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Button } from './components/ui/Button'
+import SearchBar from './components/ui/SearchBar'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -25,6 +26,7 @@ function App() {
       <Button variant='ghost' size='sm'>Więcej</Button>
       <Button variant='danger' disabled>Usuń</Button>
       <Button size='lg' className='w-full text-yellow-50'>Kup teraz</Button>
+      <SearchBar />
     </main>
   )
 }
