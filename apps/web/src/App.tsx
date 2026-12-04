@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Button } from './components/ui/Button'
 import SearchBar from './components/ui/SearchBar'
 import Tag from './components/ui/Tag'
+import NoteCard from './components/ui/NoteCard'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -29,6 +30,14 @@ function App() {
       <Button size='lg' className='w-full text-yellow-50'>Kup teraz</Button>
       <SearchBar />
       <Tag label="NEUROBIOLOGIA" />
+      <NoteCard
+    image="/notatka.png"
+    title="LTP - synapsy"
+    subject="NEUROBIOLOGIA"
+    author="Andrzej.K"
+    likes={92}
+    comments={35}
+/>
     </main>
   )
 }
