@@ -8,10 +8,29 @@ import Sidebar from "./components/ui/Sidebar";
 import SaveButton from "./components/ui/SaveButton";
 import ShareButton from "./components/ui/ShareButton";
 
+import RelatedTopic from "./components/ui/RelatedTopic";
+
+
+
 
 function App() {
   const [count, setCount] = useState(0)
 const [activeTab, setActiveTab] = useState("Strona główna");
+
+const [selectedTopic, setSelectedTopic] = useState("");
+
+const notes = [
+    { title: "LTP - synapsy", topics: ["LTP", "Synapsa"] },
+    { title: "Receptory NMDA", topics: ["NMDA", "LTP"] },
+    { title: "Receptory AMPA", topics: ["AMPA", "Synapsa"] },
+    { title: "Plastyczność synaptyczna", topics: ["LTP", "NMDA", "AMPA"] }
+];
+
+const filteredNotes = notes.filter((note) =>
+    note.topics.includes(selectedTopic)
+);
+
+
   return (
     <main className='flex min-h-screen flex-col items-center justify-center gap-4 bg-slate-50 p-8 text-slate-900'>
       <div className='text-center'>
@@ -157,6 +176,38 @@ const [activeTab, setActiveTab] = useState("Strona główna");
 <SaveButton />
 
 <ShareButton />
+
+
+<div style={{ display: "flex", gap: "20px" }}>
+    {["LTP", "Synapsa", "NMDA", "AMPA"].map((topic) => (
+        <RelatedTopic
+            key={topic}
+            label={topic}
+            selected={selectedTopic === topic}
+            onClick={() => setSelectedTopic(topic)}
+        />
+    ))}
+</div>
+
+
+{selectedTopic && (
+    <div>
+        <h2>Notatki związane z: {selectedTopic}</h2>
+
+        {filteredNotes.map((note) => (
+            <NoteCard
+                key={note.title}
+                image="/notatka.png"
+                title={note.title}
+                subject="NEUROBIOLOGIA"
+                author="Andrzej.K"
+                likes={92}
+                comments={35}
+            />
+        ))}
+    </div>
+)}
+
 
 
     </main>
