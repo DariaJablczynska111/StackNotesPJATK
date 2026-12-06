@@ -6,6 +6,8 @@ import NoteCard from './components/ui/NoteCard'
 import NavigationItem from "./components/ui/NavigationItem";
 import Sidebar from "./components/ui/Sidebar";
 import SaveButton from "./components/ui/SaveButton";
+import ShareButton from "./components/ui/ShareButton";
+
 
 function App() {
   const [count, setCount] = useState(0)
@@ -153,6 +155,9 @@ const [activeTab, setActiveTab] = useState("Strona główna");
 </Sidebar>
 
 <SaveButton />
+
+<ShareButton />
+
 
     </main>
   )
