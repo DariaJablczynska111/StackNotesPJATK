@@ -4,6 +4,7 @@ import SearchBar from './components/ui/SearchBar'
 import Tag from './components/ui/Tag'
 import NoteCard from './components/ui/NoteCard'
 import NavigationItem from "./components/ui/NavigationItem";
+import Sidebar from "./components/ui/Sidebar";
 
 function App() {
   const [count, setCount] = useState(0)
@@ -40,6 +41,7 @@ const [activeTab, setActiveTab] = useState("Strona główna");
     likes={92}
     comments={35}
 />
+<Sidebar>
 <NavigationItem
     label="Strona główna"
     active={activeTab === "Strona główna"}
@@ -147,6 +149,7 @@ const [activeTab, setActiveTab] = useState("Strona główna");
         </svg>
     }
 />
+</Sidebar>
     </main>
   )
 }
