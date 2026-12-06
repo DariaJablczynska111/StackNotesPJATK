@@ -1,0 +1,43 @@
+.navigation-item {
+    width: 243px;
+    height: 43px;
+    border-radius: 15px;
+    border: none;
+    background: transparent;
+    color: #6D94C5;
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0 18px;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.navigation-item.active {
+    background: #CBDCEB;
+}
+
+.navigation-item:hover {
+    background: #CBDCEB;
+}
+
+.navigation-icon {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.navigation-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.navigation-label {
+    white-space: nowrap;
+}

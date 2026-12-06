@@ -3,12 +3,13 @@ import { Button } from './components/ui/Button'
 import SearchBar from './components/ui/SearchBar'
 import Tag from './components/ui/Tag'
 import NoteCard from './components/ui/NoteCard'
+import NavigationItem from "./components/ui/NavigationItem";
 
 function App() {
   const [count, setCount] = useState(0)
-
+const [activeTab, setActiveTab] = useState("Strona główna");
   return (
-    <main className='flex min-h-screen flex-col items-center justify-center gap-6 bg-slate-50 p-8 text-slate-900'>
+    <main className='flex min-h-screen flex-col items-center justify-center gap-4 bg-slate-50 p-8 text-slate-900'>
       <div className='text-center'>
         <h1 className='text-4xl font-bold'>Get started</h1>
         <p className='mt-2 text-slate-600'>
@@ -31,12 +32,120 @@ function App() {
       <SearchBar />
       <Tag label="NEUROBIOLOGIA" />
       <NoteCard
+      
     image="/notatka.png"
     title="LTP - synapsy"
     subject="NEUROBIOLOGIA"
     author="Andrzej.K"
     likes={92}
     comments={35}
+/>
+<NavigationItem
+    label="Strona główna"
+    active={activeTab === "Strona główna"}
+    onClick={() => setActiveTab("Strona główna")}
+    icon={
+        <svg viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.5">
+            <path d="M3 10L12 2L21 10V22H15V15H9V22H3Z" />
+        </svg>
+    }
+/>
+
+<NavigationItem
+    label="Szukaj notatek"
+    active={activeTab === "Szukaj notatek"}
+    onClick={() => setActiveTab("Szukaj notatek")}
+    icon={
+        <svg viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.5">
+            <circle cx="10" cy="10" r="7" />
+            <path d="M15 15L22 22" />
+        </svg>
+    }
+/>
+
+<NavigationItem
+    label="Moje zasoby"
+    active={activeTab === "Moje zasoby"}
+    onClick={() => setActiveTab("Moje zasoby")}
+    icon={
+        <svg viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.5">
+            <path d="M3 5H9L11 7H21V20H3Z" />
+        </svg>
+    }
+/>
+<NavigationItem
+    label="Ranking"
+    active={activeTab === "Ranking"}
+    onClick={() => setActiveTab("Ranking")}
+    icon={
+        <svg viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.5">
+            <path d="M7 3H17V9A5 5 0 0 1 7 9Z" />
+            <path d="M7 5H3V8Q3 12 8 12" />
+            <path d="M17 5H21V8Q21 12 16 12" />
+            <path d="M12 14V20M7 21H17" />
+        </svg>
+    }
+/>
+<NavigationItem
+    label="Partnerzy"
+    active={activeTab === "Partnerzy"}
+    onClick={() => setActiveTab("Partnerzy")}
+    icon={
+        <svg viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.5">
+            <path d="M2 8L12 3L22 8L12 13Z" />
+            <path d="M6 10V17Q12 22 18 17V10" />
+            <path d="M22 8V16" />
+        </svg>
+    }
+/>
+<hr style={{
+    width: "243px",
+    border: "none",
+    borderTop: "1px solid #CAB37D"
+}} />
+<NavigationItem
+    label="Ustawienia"
+    active={activeTab === "Ustawienia"}
+    onClick={() => setActiveTab("Ustawienia")}
+    icon={
+        <svg viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.5">
+            <path d="M9 3H15L16 6L19 5L22 10L19 12L22 14L19 19L16 18L15 21H9L8 18L5 19L2 14L5 12L2 10L5 5L8 6Z" />
+            <circle cx="12" cy="12" r="3" />
+        </svg>
+    }
+/>
+<NavigationItem
+    label="Pomoc"
+    active={activeTab === "Pomoc"}
+    onClick={() => setActiveTab("Pomoc")}
+    icon={
+        <svg viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.5">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M9 8A3 3 0 1 1 13 11Q12 12 12 14" />
+            <circle cx="12" cy="17" r="0.5" />
+        </svg>
+    }
 />
     </main>
   )
