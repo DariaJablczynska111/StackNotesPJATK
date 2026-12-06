@@ -59,3 +59,77 @@
     align-items: center;
     gap: 4px;
 }
+.note-like {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: transparent;
+    border: none;
+    padding: 0;
+    color: #6D94C5;
+    font: inherit;
+    cursor: pointer;
+}
+
+.note-like:hover {
+    color: #3E70AF;
+}
+.note-open-image,
+.note-open-title {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    color: inherit;
+    font: inherit;
+}
+
+.note-open-image {
+    display: block;
+    width: 100%;
+}
+
+.note-open-title:hover {
+    text-decoration: underline;
+}
+.note-card-tag {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.note-card-tag:hover {
+    opacity: 0.85;
+}
+.note-comments {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: transparent;
+    border: none;
+    padding: 0;
+    color: #6D94C5;
+    font: inherit;
+    cursor: pointer;
+}
+
+.note-comments:hover {
+    color: #3E70AF;
+}
+.note-author {
+    background: transparent;
+    border: none;
+    padding: 0;
+    font: inherit;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #5180BB;
+}
+
+.note-author:hover {
+    color: #3E70AF;
+    text-decoration: underline;
+}
