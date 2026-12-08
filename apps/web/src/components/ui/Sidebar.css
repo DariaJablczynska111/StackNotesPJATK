@@ -1,33 +1,33 @@
 .sidebar {
-    width: 280px;
-    min-height: 100vh;
-    background-color: #F5EFE6;
-    padding: 24px 18px;
-    box-sizing: border-box;
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
+  width: 280px;
+  min-height: 100vh;
+  background-color: #f5efe6;
+  padding: 24px 18px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
 }
 
 .sidebar-logo {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
 }
 
 .logo-icon {
-    width: 60px;
-    height: auto;
+  width: 60px;
+  height: auto;
 }
 
 .logo-name {
-    width: 175px;
-    height: auto;
+  width: 175px;
+  height: auto;
 }
 
 .sidebar-navigation {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }

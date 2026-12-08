@@ -1,126 +1,117 @@
-
 .share-container {
-    position: relative;
+  position: relative;
 }
 
 .share-button {
-    width: 79px;
-    height: 69px;
-    background-color: #E8DFCA;
-    border: 1px solid #B1AB9D;
-    border-radius: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.2);
+  width: 79px;
+  height: 69px;
+  background-color: #e8dfca;
+  border: 1px solid #b1ab9d;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.2);
 }
 
 .share-button:hover {
-    background-color: #E0D0A9;
+  background-color: #e0d0a9;
 }
 
 .share-menu {
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 450px;
-    max-width: 90vw;
-    background-color: #F5EFE6;
-    padding: 20px;
-    border-radius: 15px;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
-    font-family: "Inter", sans-serif;
-    z-index: 1000;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 450px;
+  max-width: 90vw;
+  background-color: #f5efe6;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  font-family: "Inter", sans-serif;
+  z-index: 1000;
 }
 
 .share-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .share-header h2 {
-    font-size: 24px;
-    font-weight: 600;
-    margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
 }
 
 .share-header button {
-    background: none;
-    border: none;
-    font-size: 30px;
-    cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 30px;
+  cursor: pointer;
 }
 
 .share-menu p {
-    color: #666666;
-    font-size: 18px;
-    margin: 15px 0;
+  color: #666666;
+  font-size: 18px;
+  margin: 15px 0;
 }
 
 .share-menu > button {
-    width: 100%;
-    min-height: 65px;
-    background-color: #CBDCEB;
-    border: none;
-    border-radius: 12px;
-    margin-bottom: 15px;
-    padding: 15px;
-    text-align: left;
-    font-size: 20px;
-    font-weight: 400;
-    color: #000000;
-    cursor: pointer;
+  width: 100%;
+  min-height: 65px;
+  background-color: #cbdceb;
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  padding: 15px;
+  text-align: left;
+  font-size: 20px;
+  font-weight: 400;
+  color: #000000;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 15px;
 }
 
 .share-menu > button:hover {
-    background-color: #A9C3DA;
-}
-
-.share-menu > button {
-    display: flex;
-    align-items: center;
-    gap: 12px;
+  background-color: #a9c3da;
 }
 
 .share-option-icon {
-    color: #527DAA;
-    font-size: 24px;
-    width: 28px;
-    flex-shrink: 0;
-    text-align: center;
+  color: #527daa;
+  font-size: 24px;
+  width: 28px;
+  flex-shrink: 0;
+  text-align: center;
 }
 
 .share-option-label {
-    flex: 1;
+  flex: 1;
 }
 
 .share-arrow {
-    color: #527DAA;
-    font-size: 30px;
-    font-weight: 400;
+  color: #527daa;
+  font-size: 30px;
+  font-weight: 400;
 }
 
 .share-qr {
-    display: flex;
-    justify-content: center;
-    padding: 15px;
-    background-color: white;
-    border-radius: 12px;
-    margin-top: 10px;
-}
-.share-menu > button {
-    display: flex;
-    align-items: center;
-    gap: 15px;
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  background-color: white;
+  border-radius: 12px;
+  margin-top: 10px;
 }
 
 .share-menu > button span {
-    flex: 1;
+  flex: 1;
 }
 
 .share-menu > button svg {
-    flex-shrink: 0;
+  flex-shrink: 0;
 }

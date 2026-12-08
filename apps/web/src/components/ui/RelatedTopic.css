@@ -1,25 +1,25 @@
 .related-topic {
-    min-width: 96px;
-    height: 43px;
-    padding: 0 30px;
-    background-color: #CBDCEB;
-    border: 2px solid #9FAFC5;
-    border-radius: 30px;
-    color: #2A4B77;
-    font-family: "Afacad", sans-serif;
-    font-size: 30px;
-    font-weight: 400;
-    cursor: pointer;
-    box-sizing: border-box;
-    transition: background-color 0.2s;
+  min-width: 96px;
+  height: 43px;
+  padding: 0 30px;
+  background-color: #cbdceb;
+  border: 2px solid #9fafc5;
+  border-radius: 30px;
+  color: #2a4b77;
+  font-family: "Afacad", sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: background-color 0.2s;
 }
 
 .related-topic:hover {
-    background-color: #95B2CD;
-    border-color: rgba(100, 139, 191, 0.8);
+  background-color: #95b2cd;
+  border-color: rgba(100, 139, 191, 0.8);
 }
 
 .related-topic.selected {
-    background-color: #6D94C5;
-    border-color: #2A4B77;
+  background-color: #6d94c5;
+  border-color: #2a4b77;
 }

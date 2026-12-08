@@ -1,28 +1,29 @@
 .note-tag {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 164px;
-    height: 32px;
-    padding: 0 12px;
-    background-color: #E1ECF5;
-    color: #3E70AF;
-    border-radius: 16px;
-    font-size: 16px;
-    font-weight: 400;
-    text-transform: uppercase;
-    box-sizing: border-box;
-}.note-tag {
-    border: none;
-    cursor: pointer;
-    transition: background-color 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 164px;
+  height: 32px;
+  padding: 0 12px;
+  background-color: #e1ecf5;
+  color: #3e70af;
+  border-radius: 16px;
+  font-size: 16px;
+  font-weight: 400;
+  text-transform: uppercase;
+  box-sizing: border-box;
+}
+.note-tag {
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
 }
 
 .note-tag:hover {
-    background-color: #CBDCEB;
+  background-color: #cbdceb;
 }
 
 .note-tag.selected {
-    background-color: #6D94C5;
-    color: #FFFFFF;
+  background-color: #6d94c5;
+  color: #ffffff;
 }
